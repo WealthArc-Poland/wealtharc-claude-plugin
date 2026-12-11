@@ -10,6 +10,7 @@
   "homepage": "https://github.com/WealthArc-Poland/wealtharc-claude-plugin",
   "repository": "https://github.com/WealthArc-Poland/wealtharc-claude-plugin",
   "license": "Apache-2.0",
+  "privacyPolicyUrl": "https://wealtharc.com/privacy-policy",
   "keywords": [
     "wealtharc",
     "portfolio",
