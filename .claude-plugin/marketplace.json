@@ -1,0 +1,16 @@
+{
+  "name": "wealtharc",
+  "description": "The official WealthArc plugin for Claude, installable straight from this repository.",
+  "owner": {
+    "name": "WealthArc",
+    "email": "contact@wealtharc.com"
+  },
+  "plugins": [
+    {
+      "name": "wealtharc",
+      "source": "./",
+      "description": "WealthArc portfolios, positions, transactions and metrics in Claude.",
+      "category": "finance"
+    }
+  ]
+}

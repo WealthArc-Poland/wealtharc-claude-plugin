@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wealtharc": {
+      "type": "http",
+      "url": "https://mcp.wealtharc.com/mcp"
+    }
+  }
+}
