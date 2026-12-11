@@ -16,6 +16,15 @@ The plugin is read-only. Claude sees only the data your WealthArc account is all
 | `wealtharc-portfolio-summary` | Step-by-step portfolio overview, for example before a client meeting. |
 | `wealtharc-response-format` | How to present results: as-of date, currency, number formatting, truncation and errors. |
 
+- **Agents** (`agents/`) for multi-step tasks. Each agent runs the WealthArc tool calls in its own context and returns only the result, so large responses do not fill the conversation:
+
+| Agent | What it does |
+|---|---|
+| `client-meeting-prep` | One-page brief before a client meeting: key figures and their change over a period, largest holdings, recent activity, open points. |
+| `portfolio-comparison` | Side-by-side comparison of two or more portfolios as of one date: key figures, allocation, largest holdings, activity. |
+
+Agents cannot write files, run commands or access the web. They load in Claude Code and Cowork; in Claude chat the skills and the connector work without them.
+
 ## Requirements
 
 - A WealthArc account with access to the WealthArc MCP server. Ask your WealthArc administrator or contact WealthArc to enable it.
@@ -41,6 +50,8 @@ Then run `/mcp`, select `wealtharc` and sign in.
 - "What does portfolio X hold, grouped by asset class?"
 - "Show the last 20 transactions of portfolio X."
 - "How has portfolio X performed since the start of the year?"
+- "Prepare me for tomorrow's meeting with the client of portfolio X."
+- "Compare portfolios X and Y as of the end of last month."
 
 ## Data and privacy
 
