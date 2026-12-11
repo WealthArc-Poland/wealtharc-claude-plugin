@@ -1,0 +1,19 @@
+{
+  "name": "wealtharc",
+  "version": "0.3.0",
+  "description": "WealthArc portfolios, positions, transactions, assets and portfolio daily metrics through the WealthArc MCP server. Read-only. Data is limited to what the signed-in user may see. Skills explain which tool answers which question, how to write OData parameters, how to summarize a portfolio and how to present results.",
+  "author": {
+    "name": "WealthArc",
+    "email": "contact@wealtharc.com",
+    "url": "https://wealtharc.com"
+  },
+  "homepage": "https://github.com/WealthArc-Poland/wealtharc-claude-plugin",
+  "repository": "https://github.com/WealthArc-Poland/wealtharc-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "wealtharc",
+    "portfolio",
+    "wealth-management",
+    "mcp"
+  ]
+}
