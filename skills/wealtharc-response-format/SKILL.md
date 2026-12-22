@@ -1,6 +1,6 @@
 ---
 name: wealtharc-response-format
-description: Presentation rules for answers built from WealthArc data: language, as-of date, currency and number formatting, tables versus bullets, truncation notices, separating data from interpretation and reporting errors. Use whenever you present WealthArc results to the user.
+description: "Presentation rules for answers built from WealthArc data: language, as-of date, currency and number formatting, tables versus bullets, truncation notices, separating data from interpretation and reporting errors. Use whenever you present WealthArc results to the user."
 ---
 
 # Presenting WealthArc results

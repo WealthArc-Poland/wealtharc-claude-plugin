@@ -1,6 +1,6 @@
 ---
 name: wealtharc-portfolio-summary
-description: Step-by-step workflow for a portfolio overview in WealthArc, such as "summarize portfolio X", "how is portfolio X doing", "what does X hold" or "prepare me for a client meeting about X". Combines GetPortfolios, GetPortfolioDailyMetrics, GetPositions, GetTransactions and GetAssetById. Use for any multi-tool question about one portfolio.
+description: "Step-by-step workflow for a portfolio overview in WealthArc, such as \"summarize portfolio X\", \"how is portfolio X doing\", \"what does X hold\" or \"prepare me for a client meeting about X\". Combines GetPortfolios, GetPortfolioDailyMetrics, GetPositions, GetTransactions and GetAssetById. Use for any multi-tool question about one portfolio."
 ---
 
 # Portfolio summary workflow

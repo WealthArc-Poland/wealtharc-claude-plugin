@@ -1,18 +1,20 @@
 ---
 name: wealtharc-meeting-brief-html
-description: Turns a finished WealthArc client meeting brief into a branded, print-ready HTML file with the WealthArc logo, using template.html next to this file. Use after a meeting brief is written, when the user wants the brief as a file, a printout or something to share, or when the client-meeting-prep agent finishes.
+description: "Turns a finished WealthArc client meeting brief into a branded, print-ready HTML file with the WealthArc logo, using the HTML template in template.md next to this file. Use after a meeting brief is written, when the user wants the brief as a file, a printout or something to share, or when the client-meeting-prep agent finishes."
 ---
 
 # Meeting brief as HTML
 
-Build the file from `template.html` in this skill's folder. Do not design your
-own page: the template carries the WealthArc logo, colors and print layout.
+Build the file from the HTML template in `template.md` in this skill's folder.
+Do not design your own page: the template carries the WealthArc logo, colors
+and print layout.
 
 ## Steps
 
 1. Write the brief first (`wealtharc-portfolio-summary`, or the
    client-meeting-prep agent). The HTML holds the same content and nothing more.
-2. Read `template.html`. Fill every `{{PLACEHOLDER}}`, repeat the rows marked
+2. Read `template.md` and take the HTML document from its `html` code block,
+   without the fences. Fill every `{{PLACEHOLDER}}`, repeat the rows marked
    `repeat`, delete blocks marked `optional` that have no data, and remove all
    HTML comments.
 3. Write the labels (`TITLE`, `HEADING_*`, `COL_*`, `LABEL_*`) in the user's

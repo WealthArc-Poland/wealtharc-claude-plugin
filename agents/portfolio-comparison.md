@@ -1,6 +1,6 @@
 ---
 name: portfolio-comparison
-description: Compares two or more WealthArc portfolios side by side as of one statement date: value, allocation, largest holdings and activity over a period. Use when the user asks to compare portfolios, rank them, or find differences between clients' portfolios. Runs the WealthArc tool calls in its own context and returns only the comparison.
+description: "Compares two or more WealthArc portfolios side by side as of one statement date: value, allocation, largest holdings and activity over a period. Use when the user asks to compare portfolios, rank them, or find differences between clients' portfolios. Runs the WealthArc tool calls in its own context and returns only the comparison."
 disallowedTools: Write, Edit, NotebookEdit, Bash, WebFetch, WebSearch
 color: green
 ---

@@ -1,6 +1,6 @@
 ---
 name: wealtharc-overview
-description: Explains what WealthArc data is and which WealthArc MCP tool answers which question about portfolios, positions, transactions, assets, cash accounts, instruments, crypto assets and portfolio daily metrics. Use whenever the user asks about WealthArc, a portfolio, holdings, client assets, AuM, performance or transactions, even if they do not name a tool.
+description: "Explains what WealthArc data is and which WealthArc MCP tool answers which question about portfolios, positions, transactions, assets, cash accounts, instruments, crypto assets and portfolio daily metrics. Use whenever the user asks about WealthArc, a portfolio, holdings, client assets, AuM, performance or transactions, even if they do not name a tool."
 ---
 
 # WealthArc overview

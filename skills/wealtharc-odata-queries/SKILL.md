@@ -1,6 +1,6 @@
 ---
 name: wealtharc-odata-queries
-description: How to fill the select, expand, filter, orderby, top, skip and count parameters of the WealthArc MCP list tools (GetPortfolios, GetPositions, GetTransactions, GetAssets, GetCashAccounts, GetInstruments, GetCryptoAssets, GetPortfolioDailyMetrics) and the key parameter of the ById tools. Use whenever you call a WealthArc tool, even if the user does not mention filtering or sorting.
+description: "How to fill the select, expand, filter, orderby, top, skip and count parameters of the WealthArc MCP list tools (GetPortfolios, GetPositions, GetTransactions, GetAssets, GetCashAccounts, GetInstruments, GetCryptoAssets, GetPortfolioDailyMetrics) and the key parameter of the ById tools. Use whenever you call a WealthArc tool, even if the user does not mention filtering or sorting."
 ---
 
 # Querying WealthArc MCP tools

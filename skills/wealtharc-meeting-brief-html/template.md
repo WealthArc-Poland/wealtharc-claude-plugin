@@ -1,3 +1,10 @@
+# WealthArc meeting brief template
+
+The HTML document for the meeting brief file. Fill it as `SKILL.md` in this
+folder describes and save it as an `.html` file. Copy only the content of the
+code block below: not this heading, not this text and not the fences.
+
+```html
 <!DOCTYPE html>
 <!--
   WealthArc client meeting brief. Fill every {{PLACEHOLDER}}, repeat the rows
@@ -224,3 +231,4 @@
 </main>
 </body>
 </html>
+```
